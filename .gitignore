@@ -1,0 +1,91 @@
+# =============================
+# Terraform State Files
+# =============================
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+
+# =============================
+# Terraform Working Directory
+# =============================
+.terraform/
+
+# =============================
+# Terraform Crash Logs
+# =============================
+crash.log
+crash.*.log
+
+# =============================
+# Terraform Variable Files
+# (often contain secrets)
+# =============================
+*.tfvars
+*.tfvars.json
+
+# Allow example variable files
+!*.example.tfvars
+!terraform.tfvars.example
+
+# =============================
+# Override Files
+# =============================
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# =============================
+# CLI Configuration Files
+# =============================
+.terraformrc
+terraform.rc
+
+# =============================
+# OS Files
+# =============================
+.DS_Store
+Thumbs.db
+
+# =============================
+# IDE / Editor
+# =============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =============================
+# Logs
+# =============================
+*.log
+
+# =============================
+# Local Environment Files
+# =============================
+.env
+.env.*
+
+# =============================
+# Terraform Plan Output
+# =============================
+*.tfplan
+
+# =============================
+# Misc Temporary Files
+# =============================
+tmp/
+temp/
+
+# =============================
+# Lambda Node.js Dependencies
+# =============================
+modules/serverless/lambda_src/node_modules/
+modules/serverless/lambda_src/package-lock.json
+modules/serverless/lambda_src/npm-debug.log*
+modules/serverless/lambda_src/yarn-error.log*
+
+# Optional: ignore build artifacts if you bundle lambda
+modules/serverless/lambda_src/dist/
+modules/serverless/lambda_src/build/
