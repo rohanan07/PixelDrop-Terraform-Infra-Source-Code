@@ -18,6 +18,7 @@ The application layer deployed on this infrastructure is maintained in a separat
 ---
 
 # 🏗️ Architecture Overview
+![Architecture Diagram](./pixeldrop.png)
 
 The infrastructure implements a **highly available three-tier architecture on AWS** across multiple Availability Zones.
 
