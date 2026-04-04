@@ -18,7 +18,7 @@ The application layer deployed on this infrastructure is maintained in a separat
 ---
 
 # 🏗️ Architecture Overview
-![Architecture Diagram](./pixeldrop.png)
+![Architecture Diagram](https://github.com/rohanan07/PixelDrop-Terraform-Infra-Source-Code/blob/main/pixeldrop%20terraform%20architecture.png)
 
 The infrastructure implements a **highly available three-tier architecture on AWS** across multiple Availability Zones.
 
